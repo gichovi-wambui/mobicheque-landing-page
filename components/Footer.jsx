@@ -41,11 +41,11 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2.5">
               <Image
-                src="/logo/logo.png"
+                src="/logo/logo.svg"
                 alt=""
                 width={32}
                 height={32}
-                className="h-8 w-8 rounded-lg object-contain"
+                className="h-8 w-8"
               />
               <span className="text-lg font-semibold">MobiCheque</span>
             </div>
