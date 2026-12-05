@@ -52,12 +52,12 @@ export default function Navbar() {
           aria-label="MobiCheque home"
         >
           <Image
-            src="/logo/logo.png"
+            src="/logo/logo.svg"
             alt=""
             width={32}
             height={32}
             priority
-            className="h-8 w-8 rounded-lg object-contain"
+            className="h-8 w-8"
           />
           <span className="text-lg font-semibold tracking-[-0.01em] text-mc-ink">
             MobiCheque
