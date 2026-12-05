@@ -78,9 +78,10 @@ const CAPABILITIES = [
 
 export default function Console() {
   return (
-    <section id="console" className="bg-mc-surface py-24 md:py-28">
+    <section id="console" className="bg-mc-green-dark py-24 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeading
+          tone="dark"
           eyebrow="For institutions"
           title="The console your reviewers work in"
           description="Depositors get an app. Your operations team gets a queue built for deciding on cheques quickly, with the full picture on every case."
@@ -204,11 +205,11 @@ export default function Console() {
           <div className="min-w-0 space-y-8">
             {CAPABILITIES.map((item, i) => (
               <Reveal key={item.title} delay={i * 90}>
-                <div className="border-l-2 border-mc-green/30 pl-6">
-                  <h3 className="text-lg font-semibold text-mc-ink">
+                <div className="border-l-2 border-mc-green pl-6">
+                  <h3 className="text-lg font-semibold text-white">
                     {item.title}
                   </h3>
-                  <p className="mt-2 leading-relaxed text-mc-muted">
+                  <p className="mt-2 leading-relaxed text-white/65">
                     {item.body}
                   </p>
                 </div>

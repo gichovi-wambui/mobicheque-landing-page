@@ -57,7 +57,7 @@ export default function Demo() {
     "w-full rounded-xl border border-mc-border bg-white px-4 py-3 text-mc-ink placeholder:text-mc-faint transition-colors focus:border-mc-green focus:outline-none";
 
   return (
-    <section id="demo" className="bg-mc-surface py-24 md:py-28">
+    <section id="demo" className="bg-mc-green-tint py-24 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           {/* Pitch */}

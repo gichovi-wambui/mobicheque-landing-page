@@ -11,7 +11,9 @@ export default function SectionHeading({
   description,
   align = "center",
   className = "",
+  tone = "light",
 }) {
+  const dark = tone === "dark";
   const centered = align === "center";
 
   return (
@@ -21,7 +23,7 @@ export default function SectionHeading({
       {eyebrow && (
         <Reveal>
           <span
-            className={`inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-mc-green ${
+            className={`inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] ${dark ? "text-mc-green-tint/80" : "text-mc-green"} ${
               centered ? "justify-center" : ""
             }`}
           >
@@ -32,7 +34,7 @@ export default function SectionHeading({
       )}
 
       <Reveal delay={60}>
-        <h2 className="mt-4 text-3xl md:text-4xl lg:text-[2.75rem] font-semibold tracking-[-0.02em] text-mc-ink leading-[1.12] text-balance">
+        <h2 className={`mt-4 text-3xl md:text-4xl lg:text-[2.75rem] font-semibold tracking-[-0.02em] ${dark ? "text-white" : "text-mc-ink"} leading-[1.12] text-balance`}>
           {title}
         </h2>
       </Reveal>
@@ -40,7 +42,7 @@ export default function SectionHeading({
       {description && (
         <Reveal delay={120}>
           <p
-            className={`mt-5 text-lg leading-relaxed text-mc-muted ${
+            className={`mt-5 text-lg leading-relaxed ${dark ? "text-white/70" : "text-mc-muted"} ${
               centered ? "mx-auto max-w-2xl" : ""
             }`}
           >
